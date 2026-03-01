@@ -1,0 +1,6 @@
+@echo off
+echo Starting Smart School Management Website...
+echo Please wait a few seconds...
+start http://localhost:5174
+cmd /c "npm run dev"
+pause
